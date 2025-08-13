@@ -1,0 +1,11 @@
+{
+  "ID": "qiyam-plugin",
+  "ActionKeyword": "qiyam",
+  "Name": "Qiyam al-Layl Calculator",
+  "Description": "muslim plugin that Calculate night into three parts for Qiyam al-Layl with location",
+  "Author": "TAYAKAZA",
+  "Version": "1.0",
+  "Language": "python",
+  "IcoPath": "qiyam.png",
+  "ExecuteFileName": "main.py"
+}
